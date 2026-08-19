@@ -89,14 +89,20 @@
 
             <a href="#home" class="logo">
 
-                <div class="logo-icon">
+                <!-- <div class="logo-icon">
                     <i class="fas fa-solar-panel"></i>
-                </div>
+                </div> -->
 
-                <div>
-                    <strong>TAMBO<span>TECH</span></strong>
-                    <small>SOLAR COMPANY</small>
-                </div>
+                <div class="brand">
+                    <img src="image/logo.png" alt="TamBoTech Solar Company Logo">
+                    <!-- <strong>TAMBOVOLT</strong>
+                    <small>ENERGY SOLUTIONS</small>
+                </div> -->
+
+                    <div>
+                        <strong>TAMBO<span>TECH</span></strong>
+                        <small>SOLAR COMPANY</small>
+                    </div>
 
             </a>
 
@@ -108,6 +114,7 @@
                 <a href="#services" class="nav-link">Services</a>
                 <a href="#products" class="nav-link">Products</a>
                 <a href="#projects" class="nav-link">Projects</a>
+                <a href="#solarcare" class="nav-link">SolarCare</a>
                 <a href="#faq" class="nav-link">FAQ</a>
                 <a href="#contact" class="nav-link">Contact</a>
 
@@ -255,7 +262,7 @@
             <div class="about-image">
 
                 <div class="image-box">
-                    <img src="images/solar-installation.jpg" alt="Solar installation by TamBoTech Solar Company">
+                    <img src="image/solar-installation.jpg" alt="Solar installation by TamBoTech Solar Company">
 
                     <div class="experience-card">
 
@@ -627,7 +634,7 @@
                 <div class="product-card">
 
                     <div class="product-image">
-                        <img src="images/solar-panel.jpg" alt="Solar panels">
+                        <img src="image/solar-panel.jpg" alt="Solar panels">
 
                         <span>Solar</span>
                     </div>
@@ -653,7 +660,7 @@
                 <div class="product-card">
 
                     <div class="product-image">
-                        <img src="images/battery.jpg" alt="Lithium solar battery">
+                        <img src="image/battery.jpg" alt="Lithium solar battery">
 
                         <span>Storage</span>
                     </div>
@@ -679,7 +686,7 @@
                 <div class="product-card">
 
                     <div class="product-image">
-                        <img src="images/inverter.jpg" alt="Solar inverter">
+                        <img src="image/inverter.jpg" alt="Solar inverter">
 
                         <span>Power</span>
                     </div>
@@ -754,7 +761,7 @@
 
                 <div class="project-card" data-category="solar">
 
-                    <img src="images/project.jpg" alt="Solar installation project">
+                    <img src="image/project.jpg" alt="Solar installation project">
 
                     <div class="project-info">
 
@@ -769,7 +776,7 @@
 
                 <div class="project-card" data-category="battery">
 
-                    <img src="images/battery.jpg" alt="Battery installation">
+                    <img src="image/battery2.jpg" alt="Battery installation">
 
                     <div class="project-info">
 
@@ -989,6 +996,556 @@
                 <button id="nextTestimonial">
                     <i class="fas fa-arrow-right"></i>
                 </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================================
+     TAMBO TECH SOLARCARE
+========================================= -->
+
+
+    <section id="solarcare" class="solarcare-section">
+
+        <div class="section-title">
+
+            <span>☀️ SolarCare</span>
+
+            <h2>
+                Solar System Maintenance & Safety
+            </h2>
+
+            <p>
+                Maintain, inspect and troubleshoot
+                your solar system with TamBoTech SolarCare.
+            </p>
+
+        </div>
+
+
+        <!-- SYSTEM STATUS -->
+
+        <div class="solar-status-card">
+
+            <div>
+
+                <span class="status-label">
+                    SYSTEM STATUS
+                </span>
+
+                <h3 id="systemStatus">
+                    ● NORMAL
+                </h3>
+
+                <p id="systemStatusMessage">
+                    Your system is ready for inspection.
+                </p>
+
+            </div>
+
+            <div class="status-icon">
+                ☀️
+            </div>
+
+        </div>
+
+
+        <!-- SOLARCARE OPTIONS -->
+
+        <div class="solarcare-grid">
+
+
+            <!-- MAINTENANCE -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    🔧
+                </div>
+
+                <h3>Maintenance</h3>
+
+                <p>
+                    Perform routine solar system
+                    maintenance and inspections.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('maintenance')">
+
+                    Start Maintenance
+
+                </button>
+
+            </div>
+
+
+            <!-- SAFETY -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    ⚠️
+                </div>
+
+                <h3>Safety Guide</h3>
+
+                <p>
+                    Learn important solar electrical
+                    and maintenance safety procedures.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('safety')">
+
+                    Safety Guide
+
+                </button>
+
+            </div>
+
+
+            <!-- TROUBLESHOOTING -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    🔍
+                </div>
+
+                <h3>Troubleshooting</h3>
+
+                <p>
+                    Identify common solar system
+                    problems and possible causes.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('troubleshooting')">
+
+                    Troubleshoot
+
+                </button>
+
+            </div>
+
+
+            <!-- BATTERY -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    🔋
+                </div>
+
+                <h3>Battery Care</h3>
+
+                <p>
+                    Check battery condition,
+                    connections and operating status.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('battery')">
+
+                    Battery Care
+
+                </button>
+
+            </div>
+
+
+            <!-- INVERTER -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    ⚡
+                </div>
+
+                <h3>Inverter Care</h3>
+
+                <p>
+                    Perform inverter inspection and
+                    record system faults.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('inverter')">
+
+                    Inverter Care
+
+                </button>
+
+            </div>
+
+
+            <!-- INSPECTION -->
+
+            <div class="solarcare-card">
+
+                <div class="solarcare-icon">
+                    📋
+                </div>
+
+                <h3>Inspection</h3>
+
+                <p>
+                    Complete a professional solar
+                    system inspection checklist.
+                </p>
+
+                <button class="solarcare-btn" onclick="openSolarCare('inspection')">
+
+                    Start Inspection
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+     CUSTOMER MANAGEMENT
+========================================= -->
+
+        <div class="customer-management">
+
+            <div class="customer-management-header">
+
+                <div>
+                    <span class="panel-label">
+                        TAMBO TECH SOLARCARE
+                    </span>
+
+                    <h2>👥 Customer Management</h2>
+
+                    <p>
+                        Manage your solar customers, systems,
+                        maintenance and service records.
+                    </p>
+                </div>
+
+                <button class="solarcare-btn" onclick="showCustomerForm()">
+
+                    + Add Customer
+
+                </button>
+
+            </div>
+
+            <!-- =========================================
+     CUSTOMER FORM MODAL
+========================================= -->
+
+            <div id="customerModal" class="customer-modal">
+
+                <div class="customer-modal-content">
+
+                    <div class="customer-modal-header">
+
+                        <div>
+
+                            <span class="panel-label">
+                                TAMBO TECH SOLAR
+                            </span>
+
+                            <h2 id="customerFormTitle">
+                                Add Customer
+                            </h2>
+
+                        </div>
+
+                        <button class="modal-close" onclick="closeCustomerForm()">
+
+                            ×
+
+                        </button>
+
+                    </div>
+
+
+                    <!-- CUSTOMER INFORMATION -->
+
+                    <h3>
+                        Customer Information
+                    </h3>
+
+
+                    <div class="solarcare-form-grid">
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Full Name *
+                            </label>
+
+                            <input type="text" id="customerFullName" placeholder="Customer full name">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Phone Number *
+                            </label>
+
+                            <input type="tel" id="customerPhoneNumber" placeholder="e.g. 08133714048">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Email
+                            </label>
+
+                            <input type="email" id="customerEmail" placeholder="customer@email.com">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Address
+                            </label>
+
+                            <input type="text" id="customerAddress" placeholder="Customer address">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SOLAR SYSTEM -->
+
+                    <h3>
+                        ☀️ Solar System Information
+                    </h3>
+
+
+                    <div class="solarcare-form-grid">
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Solar Panel Capacity
+                            </label>
+
+                            <input type="text" id="customerPanelCapacity" placeholder="e.g. 1.8kW">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Number of Panels
+                            </label>
+
+                            <input type="number" id="customerPanelCount" placeholder="e.g. 4">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Inverter
+                            </label>
+
+                            <input type="text" id="customerInverter" placeholder="e.g. Sako 3kVA">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Battery
+                            </label>
+
+                            <input type="text" id="customerBattery" placeholder="e.g. 3kWh Lithium">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Installation Date
+                            </label>
+
+                            <input type="date" id="installationDate">
+
+                        </div>
+
+
+                        <div class="solarcare-form-group">
+
+                            <label>
+                                Last Maintenance
+                            </label>
+
+                            <input type="date" id="lastMaintenanceDate">
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- NOTES -->
+
+                    <div class="solarcare-form-group">
+
+                        <label>
+                            Customer Notes
+                        </label>
+
+                        <textarea id="customerNotes" rows="4" placeholder="Enter additional information..."></textarea>
+
+                    </div>
+
+
+                    <!-- FORM BUTTONS -->
+
+                    <div class="solarcare-actions">
+
+                        <button class="solarcare-btn" onclick="saveCustomer()">
+
+                            💾 Save Customer
+
+                        </button>
+
+
+                        <button class="solarcare-secondary-btn" onclick="closeCustomerForm()">
+
+                            Cancel
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CUSTOMER STATISTICS -->
+
+            <div class="customer-stats">
+
+                <div class="customer-stat-card">
+
+                    <span>👥</span>
+
+                    <div>
+
+                        <strong id="totalCustomers">
+                            0
+                        </strong>
+
+                        <small>
+                            Total Customers
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="customer-stat-card">
+
+                    <span>🔧</span>
+
+                    <div>
+
+                        <strong id="maintenanceDue">
+                            0
+                        </strong>
+
+                        <small>
+                            Maintenance Due
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <div class="customer-stat-card">
+
+                    <span>⚡</span>
+
+                    <div>
+
+                        <strong id="activeSystems">
+                            0
+                        </strong>
+
+                        <small>
+                            Solar Systems
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH -->
+
+            <div class="customer-search">
+
+                <input type="search" id="customerSearch" placeholder="🔍 Search customer by name or phone..."
+                    oninput="searchCustomers()">
+
+            </div>
+
+
+            <!-- CUSTOMER LIST -->
+
+            <div id="customerList">
+
+                <div class="empty-customers">
+
+                    <div>
+                        👥
+                    </div>
+
+                    <h3>
+                        No customers yet
+                    </h3>
+
+                    <p>
+                        Click "Add Customer" to create your
+                        first customer record.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DYNAMIC CONTENT -->
+
+        <div id="solarcareContent" class="solarcare-content">
+
+            <div class="solarcare-welcome">
+
+                <h3>
+                    Welcome to TamBoTech SolarCare
+                </h3>
+
+                <p>
+                    Select a service above to begin.
+                </p>
 
             </div>
 

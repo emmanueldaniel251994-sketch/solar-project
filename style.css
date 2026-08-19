@@ -379,7 +379,7 @@ nav {
     align-items: center;
 
     background-image:
-        url("images/hero.jpg");
+        url("image/solar-hero.jpg");
 
     background-size: cover;
 
@@ -1552,6 +1552,195 @@ nav {
 }
 
 
+/* =========================================
+   TAMBO TECH SOLARCARE
+========================================= */
+
+.solarcare-section {
+    padding: 80px 5%;
+    background: #f8fafc;
+}
+
+.solarcare-section .section-title {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 45px;
+}
+
+.solarcare-section .section-title span {
+    color: #16a34a;
+    font-weight: 700;
+}
+
+.solarcare-section .section-title h2 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+.solarcare-section .section-title p {
+    color: #64748b;
+}
+
+
+/* SYSTEM STATUS */
+
+.solar-status-card {
+    max-width: 1100px;
+    margin: 0 auto 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px;
+
+    background: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.status-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #64748b;
+}
+
+.solar-status-card h3 {
+    color: #16a34a;
+    margin: 8px 0;
+}
+
+.status-icon {
+    font-size: 55px;
+}
+
+
+/* SOLARCARE GRID */
+
+.solarcare-grid {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* CARDS */
+
+.solarcare-card {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    transition: 0.3s;
+}
+
+.solarcare-card:hover {
+    transform: translateY(-5px);
+}
+
+.solarcare-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.solarcare-card h3 {
+    margin-bottom: 10px;
+}
+
+.solarcare-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* BUTTON */
+
+.solarcare-btn {
+    border: none;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    background: #16a34a;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: 600;
+
+    margin-top: 15px;
+}
+
+.solarcare-btn:hover {
+    background: #15803d;
+}
+
+
+/* DYNAMIC CONTENT */
+
+.solarcare-content {
+    max-width: 1100px;
+
+    margin: 40px auto 0;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+}
+
+.solarcare-welcome {
+    text-align: center;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .solarcare-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .solarcare-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .solar-status-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .solarcare-section .section-title h2 {
+        font-size: 28px;
+    }
+
+}
+
+
 /* =====================================
    FAQ
 ===================================== */
@@ -2475,4 +2664,792 @@ nav {
 
     }
 
+}
+
+/* =========================================
+   MAINTENANCE
+========================================= */
+
+.maintenance-list {
+    display: grid;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.maintenance-list label {
+    display: flex;
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.maintenance-list input {
+    width: 18px;
+    height: 18px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+
+    background: #e2e8f0;
+
+    border-radius: 20px;
+
+    margin: 10px 0 25px;
+
+    overflow: hidden;
+}
+
+#maintenanceBar {
+    width: 0%;
+    height: 100%;
+
+    background: #16a34a;
+
+    transition: 0.3s;
+}
+
+.safety-warning {
+    padding: 20px;
+
+    background: #fff7ed;
+
+    border-left: 5px solid #f97316;
+
+    border-radius: 10px;
+
+    margin: 20px 0;
+}
+
+.safety-list {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+.emergency-box {
+    margin-top: 25px;
+
+    padding: 20px;
+
+    background: #fef2f2;
+
+    border-left: 5px solid #dc2626;
+
+    border-radius: 10px;
+}
+
+.problem-buttons {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 15px;
+
+    margin: 25px 0;
+}
+
+.problem-buttons button {
+    padding: 18px;
+
+    border: 1px solid #e2e8f0;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    font-weight: 600;
+}
+
+.problem-buttons button:hover {
+    background: #dcfce7;
+}
+
+.troubleshooting-result {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    background: #f8fafc;
+
+    border-radius: 12px;
+
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+
+    .problem-buttons {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   SOLARCARE PANELS & FORMS
+========================================= */
+
+.solarcare-panel {
+    width: 100%;
+}
+
+.solarcare-panel-header {
+    margin-bottom: 30px;
+}
+
+.panel-label {
+    color: #16a34a;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.solarcare-panel h2 {
+    margin: 8px 0;
+    font-size: 30px;
+}
+
+.solarcare-panel h3 {
+    margin-top: 25px;
+    margin-bottom: 18px;
+}
+
+.solarcare-subtitle {
+    margin-top: 35px;
+}
+
+
+/* FORM GRID */
+
+.solarcare-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 20px;
+}
+
+
+.solarcare-form-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: 20px;
+}
+
+
+.solarcare-form-group label {
+    font-weight: 600;
+}
+
+
+.solarcare-form-group input,
+.solarcare-form-group select,
+.solarcare-form-group textarea {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 13px 15px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+
+.solarcare-form-group input:focus,
+.solarcare-form-group select:focus,
+.solarcare-form-group textarea:focus {
+
+    border-color: #16a34a;
+
+}
+
+
+/* BATTERY CHECKLIST */
+
+.battery-checklist {
+
+    display: grid;
+
+    gap: 12px;
+
+    margin-bottom: 25px;
+}
+
+
+.battery-checklist label {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    background: #f8fafc;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+}
+
+
+.battery-checklist input {
+
+    width: 18px;
+
+    height: 18px;
+
+}
+
+
+/* BUTTONS */
+
+.solarcare-actions {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 20px;
+}
+
+
+.solarcare-secondary-btn {
+
+    border: 1px solid #cbd5e1;
+
+    padding: 12px 18px;
+
+    border-radius: 8px;
+
+    background: white;
+
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+
+.solarcare-secondary-btn:hover {
+
+    background: #f8fafc;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .solarcare-form-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .solarcare-panel h2 {
+
+        font-size: 25px;
+
+    }
+
+}
+
+/* =========================================
+   CUSTOMER MANAGEMENT
+========================================= */
+
+.customer-management {
+
+    max-width: 1100px;
+
+    margin: 50px auto 0;
+
+    padding: 35px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 30px rgba(0, 0, 0, 0.06);
+
+}
+
+
+.customer-management-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+
+}
+
+
+.customer-management-header h2 {
+
+    margin: 8px 0;
+
+}
+
+
+.customer-management-header p {
+
+    color: #64748b;
+
+}
+
+
+/* STATISTICS */
+
+.customer-stats {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.customer-stat-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    background: #f8fafc;
+
+    border-radius: 14px;
+
+}
+
+
+.customer-stat-card>span {
+
+    font-size: 35px;
+
+}
+
+
+.customer-stat-card strong {
+
+    display: block;
+
+    font-size: 25px;
+
+}
+
+
+.customer-stat-card small {
+
+    color: #64748b;
+
+}
+
+
+/* SEARCH */
+
+.customer-search {
+
+    margin-bottom: 25px;
+
+}
+
+
+.customer-search input {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 15px 18px;
+
+    border: 1px solid #cbd5e1;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    outline: none;
+
+}
+
+
+.customer-search input:focus {
+
+    border-color: #16a34a;
+
+}
+
+
+/* CUSTOMER CARD */
+
+.customer-card {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr auto;
+
+    gap: 20px;
+
+    padding: 22px;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #e2e8f0;
+
+    border-radius: 14px;
+
+    transition: 0.2s;
+
+}
+
+
+.customer-card:hover {
+
+    box-shadow:
+        0 5px 20px rgba(0, 0, 0, 0.06);
+
+}
+
+
+.customer-card h3 {
+
+    margin: 0 0 8px;
+
+}
+
+
+.customer-phone {
+
+    color: #16a34a;
+
+    font-weight: 600;
+
+}
+
+
+.customer-system-info {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 12px;
+
+}
+
+
+.customer-tag {
+
+    padding: 6px 10px;
+
+    background: #f1f5f9;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+
+}
+
+
+.customer-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+}
+
+
+.customer-action-btn {
+
+    border: none;
+
+    padding: 10px 13px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    background: #f1f5f9;
+
+}
+
+
+.customer-action-btn:hover {
+
+    background: #dcfce7;
+
+}
+
+
+.customer-delete-btn:hover {
+
+    background: #fee2e2;
+
+}
+
+
+/* EMPTY STATE */
+
+.empty-customers {
+
+    text-align: center;
+
+    padding: 50px 20px;
+
+    color: #64748b;
+
+}
+
+
+.empty-customers>div {
+
+    font-size: 50px;
+
+}
+
+
+/* MODAL */
+
+.customer-modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 20px;
+
+    background:
+        rgba(0, 0, 0, 0.55);
+
+    z-index: 9999;
+
+}
+
+
+.customer-modal.active {
+
+    display: flex;
+
+}
+
+
+.customer-modal-content {
+
+    width: 100%;
+
+    max-width: 850px;
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 35px;
+
+    background: white;
+
+    border-radius: 18px;
+
+}
+
+
+.customer-modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 25px;
+
+}
+
+
+.modal-close {
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f1f5f9;
+
+    font-size: 25px;
+
+    cursor: pointer;
+
+}
+
+
+.modal-close:hover {
+
+    background: #fee2e2;
+
+}
+
+
+/* MAINTENANCE STATUS */
+
+.maintenance-status {
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    padding: 6px 10px;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+.maintenance-ok {
+
+    background: #dcfce7;
+
+    color: #166534;
+
+}
+
+
+.maintenance-warning {
+
+    background: #fef3c7;
+
+    color: #92400e;
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .customer-management {
+
+        padding: 20px;
+
+    }
+
+
+    .customer-management-header {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .customer-stats {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .customer-card {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .customer-actions {
+
+        justify-content: flex-start;
+
+    }
+
+
+    .customer-modal-content {
+
+        padding: 22px;
+
+    }
+
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 150px;
+}
+
+.brand img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.brand span {
+    font-size: 22px;
+    font-weight: bold;
 }
